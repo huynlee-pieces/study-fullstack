@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project - Group 7</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+<body>
+  <header class="sticky top-0 z-10 bg-[#070708] border-b-2 border-base-gray">
+    <div class="container flex justify-between items-start max-[749px]:items-center border-l-1 border-r-1 border-base-gray pt-[30px] px-[40px] max-[1600px]:pt-[20px] max-[1600px]:px-[18px] max-[749px]:pt-[40px] max-[749px]:px-0 max-[749px]:pl-[16px]">
+      <h1 class="header-logo mt-[14px] max-[1600px]:mt-[13px] max-[749px]:mt-0">
+        <a href="#home">
+          <img src="./images/logo-white.png" alt="logo" class="h-[27px] max-[1600px]:h-[22px] max-[749]:h-[18px] object-cover">
+        </a>
+      </h1>
+      <nav class="header-navigation max-[990px]:hidden">
+        <ul
+          class="
+            flex border border-b-0 border-base-gray rounded-tl-[12px] rounded-tr-[12px] divide-x-1 divide-base-gray overflow-hidden
+            [&_li_a.active]:bg-active-gray [&_li_a.active]:p-[30px_50px] max-[1600px]:[&_li_a.active]:p-[24px_40px]
+            max-[990px]:hidden
+          "
+        >
+          <li>
+            <a href="./index.html" class="text-[18px] max-[1600px]:text-[14px] block p-[30px_40px] max-[1600px]:p-[24px_30px]">Home</a>
+          </li>
+          <li>
+            <a href="#" class="text-[18px] max-[1600px]:text-[14px] block p-[30px_40px] max-[1600px]:p-[24px_30px] active">About me</a>
+          </li>
+          <li>
+            <a href="./portfolioPage.html" class="text-[18px] max-[1600px]:text-[14px] block p-[30px_40px] max-[1600px]:p-[24px_30px]">Portfolio</a>
+          </li>
+          <li>
+            <a href="./servicesPage.html" class="text-[18px] max-[1600px]:text-[14px] block p-[30px_40px] max-[1600px]:p-[24px_30px]">Services</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-button max-[990px]:hidden">
+        <a href="./contactPage.html" class="button button-primary">
+          Contact me
+        </a>
+      </div>
+
+      <div class="header-button--mobile min-[991px]:hidden">
+        <input type="checkbox" id="mobile-menu-toggle" class="peer sr-only" />
+        <label for="mobile-menu-toggle" aria-label="Toggle Menu" class="group flex p-[19px] items-center justify-center rounded-tl-[28px] border border-base-gray cursor-pointer">
+          <img src="./images/icon-hamburger.svg" alt="Button hamburger" class="h-[28px]">
+        </label>
+        <nav
+          class="
+            fixed inset-x-0 top-0 bottom-0 p-[30px_20px] z-50 flex flex-col bg-[#070708] transition-all duration-300 ease-in-out
+            opacity-0 pointer-events-none translate-y-4
+            peer-checked:opacity-100 peer-checked:pointer-events-auto peer-checked:translate-y-0
+          "
+        >
+          <label for="mobile-menu-toggle" aria-label="Toggle Menu" class="flex w-max p-[10px] items-center justify-center rounded-[8px] border border-base-gray ml-auto cursor-pointer">
+            Close
+          </label>
+          <ul class="flex flex-col gap-[5px] my-[10px] divide-y-1 divide-base-gray">
+            <li><a href="./index.html" class="text-[16px] block p-[10px] mb-[5px]">Home</a></li>
+            <li><a href="#" class="text-[16px] block p-[10px] mb-[5px]">About Me</a></li>
+            <li><a href="./portfolioPage.html" class="text-[16px] block p-[10px] mb-[5px]">Portfolio</a></li>
+            <li><a href="./servicesPage.html" class="text-[16px] block p-[10px] mb-[5px]">Services</a></li>
+          </ul>
+          <div class="header-button mt-auto">
+            <a href="./contactPage.html" class="button button-primary">
+              Contact me
+            </a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="MainContent" role="main" tabindex="-1">
+    <section class="image-banner py-[100px_80px] max-[1600px]:py-[80px_60px] max-[749px]:py-[40px]" id="image-banner">
+      <div class="container">
+        <div class="relative h-[784px] max-[990px]:h-auto rounded-tr-[45px] max-[990px]:rounded-none bg-[#070708] overflow-hidden">
+          <picture class="min-[990px]:absolute min-[990px]:inset-0 w-full max-[990px]:h-[236px] max-[990px]:rounded-[14px] overflow-hidden">
+            <source media="(max-width: 990px)" srcset="./images/about-page/image-banner-mobile.png">
+            <img
+              src="./images/about-page/image-banner.png"
+              alt="Image banner"
+              class="w-full h-full object-cover"
+            >
+          </picture>
+
+          <div class="relative z-1 w-[42%] max-[1200px]:w-[45%] max-[990px]:w-full bg-[#070708] max-[990px]:mt-[30px] cutout-y-right">
+            <p class="text-[20px] max-[1600px]:text-[16px] max-[749px]:text-[14px] font-semibold text-base-gray-700 uppercase leading-[normal]">
+              About
+            </p>
+            <h1 class="text-[58px] max-[1600px]:text-[48px] max-[749px]:text-[28px] font-semibold text-white uppercase leading-[normal]">
+              About damien braun
+            </h1>
+          </div>
+
+          <div class="relative flex justify-start flex-wrap max-[990px]:grid max-[990px]:grid-cols-3 max-[749px]:grid-cols-2 gap-[20px] max-[1600px]:gap-[10px] z-1 w-full bg-[#070708] max-[990px]:mt-[30px] py-[24px_28px] max-[1600px]:py-[16px_22px] max-[749px]:py-0 cutout-y-left">
+            <div class="item flex flex-col items-start max-[749px]:items-center w-full max-w-[248px] max-[1600px]:max-w-[205px] max-[990px]:max-w-[100%] bg-base-black-light border-1 border-base-gray rounded-[12px] p-[23px_30px] max-[1600px]:p-[19px_24px] max-[749px]:p-[19px_13px]">
+              <h1 class="text-[48px] max-[1600px]:text-[34px] max-[749px]:text-[28px] font-semibold text-white leading-[normal]">
+                15+
+              </h1>
+              <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 capitalize max-[749px]:text-center">
+                Years in Business
+              </p>
+            </div>
+            <div class="item flex flex-col items-start max-[749px]:items-center w-full max-w-[248px] max-[1600px]:max-w-[205px] max-[990px]:max-w-[100%] bg-base-black-light border-1 border-base-gray rounded-[12px] p-[23px_30px] max-[1600px]:p-[19px_24px] max-[749px]:p-[19px_13px]">
+              <h1 class="text-[48px] max-[1600px]:text-[34px] max-[749px]:text-[28px] font-semibold text-white leading-[normal]">
+                500+
+              </h1>
+              <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 capitalize max-[749px]:text-center">
+                Happy Clients
+              </p>
+            </div>
+            <div class="item flex flex-col items-start max-[749px]:items-center w-full max-w-[248px] max-[1600px]:max-w-[205px] max-[990px]:max-w-[100%] bg-base-black-light border-1 border-base-gray rounded-[12px] p-[23px_30px] max-[1600px]:p-[19px_24px] max-[749px]:p-[19px_13px]">
+              <h1 class="text-[48px] max-[1600px]:text-[34px] max-[749px]:text-[28px] font-semibold text-white leading-[normal]">
+                10+
+              </h1>
+              <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 capitalize max-[749px]:text-center">
+                Photography Awards
+              </p>
+            </div>
+            <div class="item flex flex-col items-start max-[749px]:items-center w-full max-w-[248px] max-[1600px]:max-w-[205px] max-[990px]:max-w-[100%] bg-base-black-light border-1 border-base-gray rounded-[12px] p-[23px_30px] max-[1600px]:p-[19px_24px] max-[749px]:p-[19px_13px]">
+              <h1 class="text-[48px] max-[1600px]:text-[34px] max-[749px]:text-[28px] font-semibold text-white leading-[normal]">
+                05+
+              </h1>
+              <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 capitalize max-[749px]:text-center">
+                International Shoots
+              </p>
+            </div>
+            <div class="item flex flex-col items-start max-[749px]:items-center w-full max-w-[248px] max-[1600px]:max-w-[205px] max-[990px]:max-w-[100%] bg-base-black-light border-1 border-base-gray rounded-[12px] p-[23px_30px] max-[1600px]:p-[19px_24px] max-[749px]:p-[19px_13px]">
+              <h1 class="text-[48px] max-[1600px]:text-[34px] max-[749px]:text-[28px] font-semibold text-white leading-[normal]">
+                10,000+
+              </h1>
+              <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 capitalize max-[749px]:text-center">
+                Social Media Followers
+              </p>
+            </div>
+            <div class="item flex flex-col items-start max-[749px]:items-center w-full max-w-[248px] max-[1600px]:max-w-[205px] max-[990px]:max-w-[100%] bg-base-black-light border-1 border-base-gray rounded-[12px] p-[23px_30px] max-[1600px]:p-[19px_24px] max-[749px]:p-[19px_13px]">
+              <h1 class="text-[48px] max-[1600px]:text-[34px] max-[749px]:text-[28px] font-semibold text-white leading-[normal]">
+                90%
+              </h1>
+              <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 capitalize max-[749px]:text-center">
+                Client Retention Rate
+              </p>
+            </div>
+          </div>
+          <span class="block relative z-1 w-[42%] h-[36px] max-[1600px]:h-[29px] bg-[#070708] rounded-br-[50px_20px] max-[1600px]:rounded-br-[50px_13px] max-[990px]:hidden cutout-custom-space">&nbsp;</span>
+
+          <div class="absolute bottom-0 left-0 z-1 bg-[#070708] p-[18px_32px_18px_23px] max-[1600px]:p-[18px_32px_22px_22px] rounded-tr-[32px] max-[990px]:hidden cutout-bottom-left">
+            <div class="w-[137px] h-[137px] max-[1600px]:w-[100px] max-[1600px]:h-[100px] rounded-full flex items-center justify-center">
+              <img src="./images/portfolio-page/icon-4star-circle.png" alt="Icon">
+            </div>
+          </div>
+
+          <div class="absolute bottom-0 right-0 z-1 bg-[#070708] p-[66px_53px_61px_62px] max-[1600px]:p-[49px_22px_57px_70px] rounded-tl-[32px] max-[990px]:hidden cutout-bottom-right">
+            <p class="text-[18px] max-[1600px]:text-[14px] text-base-gray-700 uppercase">
+              Scroll Down To See<br>My Journey
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="quotes pb-[200px] max-[1600px]:pb-[150px] max-[749px]:pb-[80px]">
+      <div class="container pb-[80px] max-[1600px]:pb-[60px] max-[749px]:pb-[40px] border-b-1 border-base-gray">
+        <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase mb-[40px] max-[1600px]:mb-[30px] max-[749px]:mb-[20px]">
+          My Biography
+        </h1>
+        <p class="text-[20px] max-[1600px]:text-[16px] max-[749px]:text-[14px] text-base-gray-700">
+          Damien Braun's love affair with photography began at a young age, nurtured by the captivating landscapes and vibrant cultures surrounding her in the heart of the USA. Her passion for storytelling through imagery led her to embark on a photography journey that has spanned over 15 years.
+          Driven by an insatiable curiosity to explore the beauty in everyday moments, Damien has honed her craft meticulously. Her background in digital media provided her with a solid foundation, but it's her keen eye for detail and an innate ability to capture raw emotions that truly set her apart.
+          Damien's journey is more than just taking pictures; it's about capturing the essence of the human spirit, the fleeting magic of nature, and the emotions that define our lives. With each click of her camera, she weaves stories that transcend time and space.
+        </p>
+      </div>
+    </section>
+    <section class="journey pb-[200px] max-[1600px]:pb-[150px] max-[749px]:pb-[80px]">
+      <div class="container">
+        <div class="header-wrapper border-b-1 border-base-gray pb-[50px] max-[1600px]:pb-[40px] max-[749px]:pb-[20px]">
+          <div class="text text-[20px] max-[1600px]:text-[16px] max-[749px]:text-[14px] uppercase">
+            <p class="subheading text-base-gray-700 font-semibold mb-[4px] max-[1600px]:mb-[2px] max-[749px]:mb-0">Journey</p>
+            <h2 class="heading text-[58px] max-[1600px]:text-[48px] max-[749px]:text-[28px] uppercase">Damien's Journey - A Timeline</h2>
+          </div>
+        </div>
+        <div class="journey-wrapper grid grid-cols-2 max-[749px]:grid-cols-1 gap-[30px] max-[1600px]:gap-[20px] pt-[80px] max-[1600px]:pt-[60px] max-[749px]:pt-[40px]">
+          <div class="journey-item relative flex flex-col items-start w-full bg-base-black-light border-1 border-base-gray rounded-[12px] z-0 p-[49px] max-[1600px]:p-[39px] max-[749px]:p-[23px]">
+            <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase leading-[normal] mb-[20px] max-[1600px]:mb-[14px] max-[749px]:mb-[10px]">
+              Year - 2005
+            </h1>
+            <p class="description text-base-gray-700">
+              In 2005, Damien acquired her first camera, igniting her passion for photography. She started experimenting with landscapes and candid shots, marking the beginning of her visual storytelling journey.
+            </p>
+          </div>
+          <div class="journey-item relative flex flex-col items-start w-full bg-base-black-light border-1 border-base-gray rounded-[12px] z-0 p-[49px] max-[1600px]:p-[39px] max-[749px]:p-[23px]">
+            <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase leading-[normal] mb-[20px] max-[1600px]:mb-[14px] max-[749px]:mb-[10px]">
+              Year - 2010
+            </h1>
+            <p class="description text-base-gray-700">
+              Damien pursued a degree in Fine Arts with a focus on photography, refining her technical skills and artistic sensibilities.
+            </p>
+          </div>
+          <div class="journey-item relative flex flex-col items-start w-full bg-base-black-light border-1 border-base-gray rounded-[12px] z-0 p-[49px] max-[1600px]:p-[39px] max-[749px]:p-[23px]">
+            <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase leading-[normal] mb-[20px] max-[1600px]:mb-[14px] max-[749px]:mb-[10px]">
+              Year - 2012
+            </h1>
+            <p class="description text-base-gray-700">
+              In 2012, Damien held her first solo exhibition, showcasing her unique perspective on nature and people through her lens.
+            </p>
+          </div>
+          <div class="journey-item relative flex flex-col items-start w-full bg-base-black-light border-1 border-base-gray rounded-[12px] z-0 p-[49px] max-[1600px]:p-[39px] max-[749px]:p-[23px]">
+            <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase leading-[normal] mb-[20px] max-[1600px]:mb-[14px] max-[749px]:mb-[10px]">
+              Year - 2015
+            </h1>
+            <p class="description text-base-gray-700">
+              Damien officially launched her photography business in 2015, offering portrait, event, and commercial photography services.
+            </p>
+          </div>
+          <div class="journey-item relative flex flex-col items-start w-full bg-base-black-light border-1 border-base-gray rounded-[12px] z-0 p-[49px] max-[1600px]:p-[39px] max-[749px]:p-[23px]">
+            <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase leading-[normal] mb-[20px] max-[1600px]:mb-[14px] max-[749px]:mb-[10px]">
+              Year - 2017
+            </h1>
+            <p class="description text-base-gray-700">
+              Damien's work took her beyond the USA, capturing breathtaking scenes and cultures from around the world.
+            </p>
+          </div>
+          <div class="journey-item relative flex flex-col items-start w-full bg-base-black-light border-1 border-base-gray rounded-[12px] z-0 p-[49px] max-[1600px]:p-[39px] max-[749px]:p-[23px]">
+            <h1 class="text-[44px] max-[1600px]:text-[34px] max-[749px]:text-[24px] font-semibold text-base-gray-700 uppercase leading-[normal] mb-[20px] max-[1600px]:mb-[14px] max-[749px]:mb-[10px]">
+              Year - 2020
+            </h1>
+            <p class="description text-base-gray-700">
+              In 2020, Damien's dedication and creativity earned her several prestigious photography awards, solidifying her position as a visionary photographer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials pb-[200px] max-[1600px]:pb-[150px] max-[749px]:pb-[80px]">
+      <div class="container">
+        <div class="header-wrapper block border-b-1 border-base-gray pb-[50px] max-[1600px]:pb-[40px] max-[749px]:pb-[20px]">
+          <div class="text text-[20px] max-[1600px]:text-[16px] max-[749px]:text-[14px] uppercase">
+            <p class="subheading text-base-gray-700 font-semibold mb-[4px] max-[1600px]:mb-[2px] max-[749px]:mb-0">Testimonials</p>
+            <h2 class="heading text-[58px] max-[1600px]:text-[48px] max-[749px]:text-[28px] uppercase">What My Clients Say</h2>
+          </div>
+          <div class="flex justify-between items-end flex-wrap gap-[20px] max-[749px]:flex-col max-[749px]:items-start max-[749px]:flex-col-reverse mt-[20px] max-[1600px]:mt-[14px] max-[749px]:mt-[20px]">
+            <div class="total-review">
+              <p class="description text-base-black-400">Total Reviews</p>
+              <p class="text-[28px] max-[1600px]:text-[24px] max-[749px]:text-[20px] text-base-gray-600 mt-[6px]">323</p>
+            </div>
+            <div class="button-wrapper flex items-center gap-[30px] max-[1600px]:gap-[20px]">
+              <div class="button-slides flex w-max gap-[16px] max-[1600px]:gap-[10px] p-[9px] max-[1600px]:p-[7px] border-1 border-base-gray rounded-[100px] max-[749px]:hidden">
+                <a href="#" class="button-icon button-prev flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] -rotate-180"><img src="./images/icon-chervon.svg" alt="Prev" class="max-[1600px]:h-[28px]"></a>
+                <a href="#" class="button-icon button-next flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px]"><img src="./images/icon-chervon.svg" alt="Next" class="max-[1600px]:h-[28px]"></a>
+              </div>
+              <a href="#" class="button button-primary">View All Testimonials <i class="ml-[5px] -mt-[1px] fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="
+            projects-wrapper flex justify-items-center items-start gap-[30px] max-[1600px]:gap-[20px] pt-[80px] max-[1600px]:pt-[60px] max-[749px]:pt-[40px]
+            overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar
+            [&_.testimonial-item]:shrink-0 [&_.testimonial-item]:snap-start
+            [&_.testimonial-item]:w-[calc((100%-60px)/3)] max-[1600px]:[&_.testimonial-item]:w-[calc((100%-40px)/3)] max-[1200px]:[&_.testimonial-item]:w-[calc((100%-20px)/2)] max-[749px]:[&_.testimonial-item]:w-full
+          "
+        >
+          <div class="testimonial-item relative p-[39px] max-[1600px]:p-[29px] max-[749px]:p-[23px] border-1 border-base-gray rounded-[12px] max-[749px]:rounded-[10px] bg-base-black-light z-0 overflow-hidden">
+            <div class="author-information flex justify-between items-center gap-[10px] flex-wrap">
+              <div class="author-name">
+                <h5 class="text-[20px] max-[1600px]:text-[18px] max-[749px]:text-[16px] text-base-white-400">Emily Johnson</h5>
+                <p class="description text-base-black-400 mt-[4px] max-[1600px]:mt-[2px] max-[749px]:mt-0">USA, California</p>
+              </div>
+              <div class="socials-media flex w-max gap-[10px] max-[1600px]:gap-[8px] p-[9px] max-[1600px]:p-[7px] bg-[#070708] border-1 border-base-gray rounded-[100px]">
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-facebook.svg" alt="Facebook" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-twitter.svg" alt="Twitter" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-linkedin.svg" alt="Linkedin" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+              </div>
+            </div>
+            <div class="author-reviews">
+              <div class="star-reviews flex items-center gap-[5px] max-[1600px]:gap-[4px] mt-[30px] max-[1600px]:mt-[24px] max-[749px]:mt-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+              </div>
+              <div class="comment mt-[30px] max-[1600px]:mt-[24px] max-[749px]:mt-[20px]">
+                <p class="text-[20px] max-[1600px]:text-[18px] max-[749px]:text-[16px] text-base-white-400">Damien's photography doesn't just capture moments; it captures emotions. Hes work is simply mesmerizing.</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-item relative p-[39px] max-[1600px]:p-[29px] max-[749px]:p-[23px] border-1 border-base-gray rounded-[12px] max-[749px]:rounded-[10px] bg-base-black-light z-0 overflow-hidden">
+            <div class="author-information flex justify-between items-center gap-[10px] flex-wrap">
+              <div class="author-name">
+                <h5 class="text-[20px] max-[1600px]:text-[18px] max-[749px]:text-[16px] text-base-white-400">John Smith</h5>
+                <p class="description text-base-black-400 mt-[4px] max-[1600px]:mt-[2px] max-[749px]:mt-0">USA, California</p>
+              </div>
+              <div class="socials-media flex w-max gap-[10px] max-[1600px]:gap-[8px] p-[9px] max-[1600px]:p-[7px] bg-[#070708] border-1 border-base-gray rounded-[100px]">
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-facebook.svg" alt="Facebook" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-twitter.svg" alt="Twitter" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-linkedin.svg" alt="Linkedin" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+              </div>
+            </div>
+            <div class="author-reviews">
+              <div class="star-reviews flex items-center gap-[5px] max-[1600px]:gap-[4px] mt-[30px] max-[1600px]:mt-[24px] max-[749px]:mt-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+              </div>
+              <div class="comment mt-[30px] max-[1600px]:mt-[24px] max-[749px]:mt-[20px]">
+                <p class="text-[20px] max-[1600px]:text-[18px] max-[749px]:text-[16px] text-base-white-400">Damien has an incredible talent for making every event feel effortless, and the results speak for themselves.</p>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-item relative p-[39px] max-[1600px]:p-[29px] max-[749px]:p-[23px] border-1 border-base-gray rounded-[12px] max-[749px]:rounded-[10px] bg-base-black-light z-0 overflow-hidden">
+            <div class="author-information flex justify-between items-center gap-[10px] flex-wrap">
+              <div class="author-name">
+                <h5 class="text-[20px] max-[1600px]:text-[18px] max-[749px]:text-[16px] text-base-white-400">Samantha Davis</h5>
+                <p class="description text-base-black-400 mt-[4px] max-[1600px]:mt-[2px] max-[749px]:mt-0">USA, California</p>
+              </div>
+              <div class="socials-media flex w-max gap-[10px] max-[1600px]:gap-[8px] p-[9px] max-[1600px]:p-[7px] bg-[#070708] border-1 border-base-gray rounded-[100px]">
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-facebook.svg" alt="Facebook" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-twitter.svg" alt="Twitter" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+                <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-linkedin.svg" alt="Linkedin" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+              </div>
+            </div>
+            <div class="author-reviews">
+              <div class="star-reviews flex items-center gap-[5px] max-[1600px]:gap-[4px] mt-[30px] max-[1600px]:mt-[24px] max-[749px]:mt-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+                <img src="./images/icon-star-review.svg" alt="Rate" class="w-[24px] h-[24px] max-[1600px]:w-[20px] max-[1600px]:h-[20px]">
+              </div>
+              <div class="comment mt-[30px] max-[1600px]:mt-[24px] max-[749px]:mt-[20px]">
+                <p class="text-[20px] max-[1600px]:text-[18px] max-[749px]:text-[16px] text-base-white-400">I was blown away by Damien's ability to capture the essence of our wedding day. Hes photographs are our cherished memories.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center mt-[40px] min-[750px]:hidden">
+          <div class="button-slides flex w-max gap-[16px] max-[1600px]:gap-[10px] p-[9px] max-[1600px]:p-[7px] border-1 border-base-gray rounded-[100px]">
+            <a href="#" class="button-icon button-prev flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] -rotate-180"><img src="./images/icon-chervon.svg" alt="Prev" class="max-[1600px]:h-[28px]"></a>
+            <a href="#" class="button-icon button-next flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px]"><img src="./images/icon-chervon.svg" alt="Next" class="max-[1600px]:h-[28px]"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="logo-highlight pb-[100px] max-[1600px]:pb-[60px] max-[749px]:pb-[20px]">
+      <div class="container">
+        <div class="flex justify-end">
+          <img src="./images/logo-black.png" alt="Logo highlight" class="h-[213px] max-[1600px]:h-[169px] max-[749px]:h-[63px]">
+        </div>
+      </div>
+    </section>
+    <section class="marquee bg-base-black-light border-y-1 border-base-gray py-[19px] max-[1600px]:py-[15px] overflow-hidden">
+      <div class="marquee-wrapper flex gap-[20px] max-[1600px]:gap-[16px] w-max">
+        <div class="marquee-items flex items-center gap-[20px] max-[1600px]:gap-[16px]">
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Event Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Comercial Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Product Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Wedding Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Landscape Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Branding Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Portrait  Photography</p>
+          </div>
+        </div>
+        <div class="marquee-items flex items-center gap-[20px] max-[1600px]:gap-[16px]">
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Event Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Comercial Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Product Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Wedding Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Landscape Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Branding Photography</p>
+          </div>
+          <div class="marquee-item flex items-center gap-[10px] max-[1600px]:gap-[8px] max-[749px]:gap-[6px]">
+            <img src="./images/icon-8star.png" alt="Marquee" class="w-[40px] max-[1600px]:w-[30px]">
+            <p class="text-[18px] max-[1600px]:text-[14px]">Portrait  Photography</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-0">
+    <div class="footer-main border-b-1 border-base-gray">
+      <div class="container min-[1921px]:max-w-[85vw] flex max-[1199px]:flex-col bg-[#070708] border-x-1 border-base-gray">
+        <div class="main-info w-full max-[1600px]:max-w-[521px] max-[1199px]:max-w-full border-r max-[1199px]:border-r-0 max-[1199px]:border-b border-base-gray p-[100px_80px] max-[1600px]:p-[77px_60px] max-[749px]:p-[39px_15px_38px_20px]">
+          <h5 class="text-[20px] max-[1600px]:text-[16px] max-[749px]:text-[14px] font-semibold text-base-gray-700 -tracking-[1px] uppercase">A more meaningful home for photography</h5>
+          <div class="information-button mt-[50px] max-[1600px]:mt-[40px] max-[749px]:mt-[20px]">
+            <p class="text-[58px] max-[1600px]:text-[48px] max-[749px]:text-[28px] uppercase flex items-center gap-[10px]">
+              Let’s
+              <a href="#" class="button-secondary">
+                <img src="./images/Icon-arrow.svg" alt="Let’s Work Together" class="max-[1600px]:w-[24px] max-[749px]:w-[20px]">
+              </a>
+            </p>
+            <p class="text-[58px] max-[1600px]:text-[48px] max-[749px]:text-[28px] uppercase whitespace-nowrap">Work Together</p>
+          </div>
+        </div>
+        <div class="footer-menu flex justify-between max-[749px]:justify-normal items-start flex-wrap gap-[40px_50px] w-full p-[100px_80px] max-[1600px]:p-[77px_50px] max-[749px]:p-[32px_40px]">
+          <div class="link-list">
+            <a href="#" class="text-[18px] max-[1600px]:text-[14px] font-semibold text-base-gray-700 uppercase"><span>Home</span></a>
+            <ul class="font-medium mt-[20px] max-[1600px]:mt-[16px] max-[749px]:mt-[14px] space-y-[6px] max-[1600px]:space-y-[4px]">
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>About Me</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>My Works</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Testimonials</span></a></li>
+            </ul>
+          </div>
+          <div class="link-list">
+            <a href="#" class="text-[18px] max-[1600px]:text-[14px] font-semibold text-base-gray-700 uppercase"><span>Clients</span></a>
+            <ul class="font-medium mt-[20px] max-[1600px]:mt-[16px] max-[749px]:mt-[14px] space-y-[6px] max-[1600px]:space-y-[4px]">
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Klovesto</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Nukeway</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Cloven’s</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>MenVol</span></a></li>
+            </ul>
+          </div>
+          <div class="link-list">
+            <a href="#" class="text-[18px] max-[1600px]:text-[14px] font-semibold text-base-gray-700 uppercase"><span>Portfolio</span></a>
+            <ul class="font-medium mt-[20px] max-[1600px]:mt-[16px] max-[749px]:mt-[14px] space-y-[6px] max-[1600px]:space-y-[4px]">
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Events</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Portrait</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Branding</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Commerciale</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Wedding</span></a></li>
+            </ul>
+          </div>
+          <div class="link-list">
+            <a href="#" class="text-[18px] max-[1600px]:text-[14px] font-semibold text-base-gray-700 uppercase"><span>Services</span></a>
+            <ul class="font-medium mt-[20px] max-[1600px]:mt-[16px] max-[749px]:mt-[14px] space-y-[6px] max-[1600px]:space-y-[4px]">
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Portraits</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Events</span></a></li>
+              <li><a href="#" class="button-link text-[18px] max-[1600px]:text-[14px] text-[#F2F2F3] uppercase py-[5px]"><span>Commercial</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container min-[1921px]:max-w-[85vw] py-[19px] max-[1600px]:py-[17px] max-[749px]:py-[20px]">
+      <div class="flex justify-between items-center gap-[16px] max-[989px]:flex-col text-[18px] max-[1600px]:text-[14px] bg-[#070708] text-base-gray-700">
+        <div class="max-[989px]:order-1">
+          <ul class="flex flex-wrap gap-[22px] max-[1600px]:gap-[16px] max-[990px]:gap-[8px]">
+            <li>Terms & Conditions</li>|
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+        <div class="max-[989px]:order-3">
+          <div class="socials-media flex w-max gap-[10px] max-[1600px]:gap-[8px] p-[9px] max-[1600px]:p-[7px] bg-[#070708] border-1 border-base-gray rounded-[100px]">
+            <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[989px]:p-[7px]"><img src="./images/icon-facebook.svg" alt="Facebook" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+            <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-twitter.svg" alt="Twitter" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+            <a href="#" class="button-icon flex items-center justify-center rounded-full p-[13px] max-[1600px]:p-[9px] max-[749px]:p-[7px]"><img src="./images/icon-linkedin.svg" alt="Linkedin" class="h-[20px] max-[1600px]:h-[18px] max-[749px]:h-[16px]"></a>
+          </div>
+        </div>
+        <p class="max-[989px]:order-2">© 2024 Damien Braun Photography. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
